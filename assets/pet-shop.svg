@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Online pet shop project preview</title>
+  <desc id="desc">A colorful pet shop storefront and shopping interface</desc>
+  <rect width="900" height="560" fill="#d9d9ba"/>
+  <circle cx="766" cy="92" r="38" fill="#edc56e"/>
+  <rect x="86" y="64" width="728" height="438" rx="18" fill="#fffdf7"/>
+  <rect x="86" y="64" width="728" height="56" rx="18" fill="#26352f"/>
+  <text x="118" y="99" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="22">PAW STORE</text>
+  <rect x="652" y="82" width="126" height="20" rx="10" fill="#f4edda"/>
+  <circle cx="674" cy="92" r="5" fill="#26352f"/>
+  <text x="686" y="97" fill="#26352f" font-family="Arial,sans-serif" font-size="12">Cart (3)</text>
+  <rect x="118" y="148" width="664" height="172" rx="14" fill="#e8ecd7"/>
+  <circle cx="220" cy="232" r="68" fill="#c4cfaa"/>
+  <ellipse cx="220" cy="248" rx="42" ry="34" fill="#f7f3e7"/>
+  <circle cx="204" cy="236" r="7" fill="#26352f"/>
+  <circle cx="236" cy="236" r="7" fill="#26352f"/>
+  <circle cx="220" cy="253" r="6" fill="#8e725c"/>
+  <path d="M220 259c-12 0-18 8-18 16 10 7 26 7 36 0 0-8-6-16-18-16z" fill="#d49a84"/>
+  <text x="330" y="204" fill="#26352f" font-family="Arial,sans-serif" font-weight="800" font-size="34">Better care,</text>
+  <text x="330" y="242" fill="#26352f" font-family="Arial,sans-serif" font-weight="800" font-size="34">happy pets.</text>
+  <rect x="330" y="262" width="112" height="34" rx="17" fill="#ed815f"/>
+  <text x="352" y="284" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="13">SHOP NOW</text>
+  <rect x="118" y="344" width="205" height="124" rx="12" fill="#f3eee2"/>
+  <rect x="348" y="344" width="205" height="124" rx="12" fill="#edf0e4"/>
+  <rect x="578" y="344" width="204" height="124" rx="12" fill="#f1e2d7"/>
+  <rect x="148" y="362" width="145" height="62" rx="31" fill="#dfcfad"/>
+  <circle cx="207" cy="390" r="26" fill="#b38e69"/>
+  <circle cx="207" cy="388" r="18" fill="#e9d6ba"/>
+  <rect x="378" y="362" width="145" height="62" rx="31" fill="#dbe4cb"/>
+  <rect x="422" y="374" width="58" height="38" rx="19" fill="#f2bd63"/>
+  <rect x="608" y="362" width="145" height="62" rx="31" fill="#e6cbbc"/>
+  <rect x="654" y="374" width="54" height="38" rx="8" fill="#a66c50"/>
+  <text x="148" y="450" fill="#26352f" font-family="Arial,sans-serif" font-weight="700" font-size="16">Accessories</text>
+  <text x="378" y="450" fill="#26352f" font-family="Arial,sans-serif" font-weight="700" font-size="16">Pet food</text>
+  <text x="608" y="450" fill="#26352f" font-family="Arial,sans-serif" font-weight="700" font-size="16">Home &amp; care</text>
+</svg>

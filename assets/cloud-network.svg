@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Cloud and network infrastructure preview</title>
+  <desc id="desc">AWS and network components connected in a technical diagram</desc>
+  <rect width="900" height="560" fill="#efc7ac"/>
+  <rect x="78" y="58" width="744" height="444" rx="18" fill="#fbf7ef"/>
+  <text x="112" y="104" fill="#26352f" font-family="Arial,sans-serif" font-weight="800" font-size="22">CLOUD NETWORK ARCHITECTURE</text>
+  <g fill="none" stroke="#8e9b88" stroke-width="4">
+    <path d="M238 279H662"/>
+    <path d="M450 202V380"/>
+  </g>
+  <rect x="158" y="220" width="160" height="118" rx="18" fill="#dfe7d6"/>
+  <rect x="370" y="220" width="160" height="118" rx="18" fill="#cad9bd"/>
+  <rect x="582" y="220" width="160" height="118" rx="18" fill="#dfe7d6"/>
+  <circle cx="238" cy="258" r="22" fill="#26352f"/>
+  <path d="M225 258h26M238 245v26" stroke="#fff" stroke-width="5"/>
+  <text x="188" y="304" fill="#26352f" font-family="Arial,sans-serif" font-weight="700" font-size="17">VPC</text>
+  <rect x="412" y="250" width="76" height="50" rx="8" fill="#26352f"/>
+  <text x="428" y="281" fill="#fff" font-family="Arial,sans-serif" font-size="14">EC2</text>
+  <circle cx="662" cy="258" r="22" fill="#26352f"/>
+  <path d="M650 258c0-12 24-12 24 0 0 9-24 9-24 0z" fill="none" stroke="#fff" stroke-width="4"/>
+  <text x="634" y="304" fill="#26352f" font-family="Arial,sans-serif" font-weight="700" font-size="17">RDS</text>
+  <rect x="370" y="386" width="160" height="70" rx="14" fill="#26352f"/>
+  <text x="418" y="428" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="16">ROUTING</text>
+  <rect x="112" y="404" width="164" height="52" rx="26" fill="#ed815f"/>
+  <text x="145" y="436" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="15">SUBNETS</text>
+  <rect x="624" y="404" width="164" height="52" rx="26" fill="#ed815f"/>
+  <text x="659" y="436" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="15">SECURITY</text>
+</svg>
